@@ -1,0 +1,77 @@
+
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- Gradient tanımları -->
+  <defs>
+    <radialGradient id="bgGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#B83DBA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8E2DE2;stop-opacity:1" />
+    </radialGradient>
+    <linearGradient id="cakeGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A2C2A;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#6B3A4A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5D2D42;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="creamGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFB3BA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF9AAA;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="candleGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8E2DE2;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#6B3A4A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4A2C2A;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Arka plan daire -->
+  <circle cx="512" cy="512" r="480" fill="url(#bgGradient)" stroke="#7A1B7E" stroke-width="8"/>
+  
+  <!-- Pasta gölgesi -->
+  <ellipse cx="520" cy="720" rx="200" ry="40" fill="#7A1B7E" opacity="0.3"/>
+  
+  <!-- Pasta tabanı -->
+  <rect x="280" y="520" width="464" height="160" rx="20" fill="url(#cakeGradient)"/>
+  
+  <!-- Pasta orta katı -->
+  <rect x="300" y="480" width="424" height="80" rx="15" fill="#8E2DE2"/>
+  
+  <!-- Krema -->
+  <path d="M 300 480 Q 350 450 400 460 Q 450 470 500 450 Q 550 440 600 460 Q 650 470 700 450 Q 720 460 724 480 L 724 520 Q 700 500 650 510 Q 600 520 550 500 Q 500 490 450 510 Q 400 520 350 500 Q 320 490 300 500 Z" fill="url(#creamGradient)"/>
+  
+  <!-- Mum -->
+  <rect x="490" y="320" width="44" height="160" rx="5" fill="url(#candleGradient)"/>
+  
+  <!-- Mum çizgileri -->
+  <rect x="498" y="330" width="28" height="8" fill="#4A2C2A"/>
+  <rect x="498" y="350" width="28" height="8" fill="#4A2C2A"/>
+  <rect x="498" y="370" width="28" height="8" fill="#4A2C2A"/>
+  <rect x="498" y="390" width="28" height="8" fill="#4A2C2A"/>
+  <rect x="498" y="410" width="28" height="8" fill="#4A2C2A"/>
+  <rect x="498" y="430" width="28" height="8" fill="#4A2C2A"/>
+  <rect x="498" y="450" width="28" height="8" fill="#4A2C2A"/>
+  
+  <!-- Alev -->
+  <ellipse cx="512" cy="300" rx="12" ry="20" fill="#FFD700"/>
+  <ellipse cx="512" cy="295" rx="8" ry="15" fill="#FFA500"/>
+  
+  <!-- Sol balon -->
+  <ellipse cx="380" cy="340" rx="50" ry="65" fill="#00CED1"/>
+  <rect x="378" y="400" width="4" height="40" fill="#333"/>
+  
+  <!-- Sağ balon -->
+  <ellipse cx="644" cy="340" rx="50" ry="65" fill="#FF6347"/>
+  <rect x="642" y="400" width="4" height="40" fill="#333"/>
+  
+  <!-- Konfeti parçaları -->
+  <circle cx="350" cy="280" r="8" fill="#FFD700"/>
+  <circle cx="680" cy="300" r="6" fill="#FF69B4"/>
+  <circle cx="320" cy="350" r="5" fill="#00FF7F"/>
+  <circle cx="710" cy="380" r="7" fill="#FFD700"/>
+  <circle cx="400" cy="250" r="4" fill="#FF1493"/>
+  <circle cx="620" cy="270" r="5" fill="#00CED1"/>
+  
+  <!-- Konfeti oval parçaları -->
+  <ellipse cx="360" cy="320" rx="6" ry="12" fill="#FF69B4" transform="rotate(45 360 320)"/>
+  <ellipse cx="650" cy="320" rx="4" ry="8" fill="#FF1493" transform="rotate(-30 650 320)"/>
+  <ellipse cx="330" cy="400" rx="5" ry="10" fill="#00FF7F" transform="rotate(60 330 400)"/>
+  <ellipse cx="690" cy="420" rx="6" ry="10" fill="#FFD700" transform="rotate(-45 690 420)"/>
+</svg>

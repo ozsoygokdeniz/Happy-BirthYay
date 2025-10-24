@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Happy-BirthYay",
+    "slug": "happy-birthyay",
+    "version": "1.0.0",
+    "description": "Sevdiklerinizin doğum günlerini asla kaçırmayın!",
+    "owner": "ozsoygokdeniz",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#B83DBA"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.ozsoygokdeniz.happybirthyay",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#B83DBA"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
