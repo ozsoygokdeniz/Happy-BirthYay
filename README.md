@@ -157,3 +157,4 @@ Bu proje MIT lisansı altında lisanslanmıştır.
 **Yapım:** ❤️ ile React Native & Expo kullanılarak geliştirilmiştir
 
 🎉 **Sevdiklerinizin doğum günlerini bir daha asla kaçırmayın!** 🎂# Happy-BirthYay
+# Happy-BirthYay
